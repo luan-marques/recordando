@@ -1,12 +1,61 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Testando GIT</title>
+    <title>Testando Meu Site</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap">
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-    <h1>TEXTO 1 ALEATÓRIO</h1>
+    <header class="header">
+        <div class="container">
+            <h1 class="logo">MeuSite</h1>
+            <nav>
+                <a href="#">Início</a>
+                <a href="#sobre">Sobre</a>
+                <a href="#contato">Contato</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h2>Crie algo incrível 🚀</h2>
+            <p>Um site moderno com HTML, CSS e JavaScript</p>
+            <button onclick="mostrarMensagem()">Começar</button>
+        </div>
+    </section>
+
+    <main class="container">
+        <section id="sobre" class="card">
+            <h2>Sobre</h2>
+            <p>Este projeto foi criado com boas práticas de HTML semântico, design moderno e código limpo.</p>
+        </section>
+
+        <section class="card">
+            <h2>Recursos</h2>
+            <ul>
+                <li>Layout responsivo</li>
+                <li>Design moderno</li>
+                <li>JavaScript básico</li>
+            </ul>
+        </section>
+
+        <section id="contato" class="card">
+            <h2>Contato</h2>
+            <p>Email: exemplo@email.com</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 MeuSite</p>
+    </footer>
+
+    <!-- JS -->
+    <script src="script.js"></script>
 </body>
+
 </html>
